@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Portofolio Aril</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body { scroll-behavior: smooth; }
+section { padding: 100px 0; }
+
+.page { display: none; }
+#homePage { display: block; }
+
+.bg-green { background-color: #e8f5e9; }
+.bg-white { background-color: #ffffff; }
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+<div class="container justify-content-center">
+<ul class="navbar-nav gap-4">
+<li class="nav-item"><a class="nav-link text-white" href="#" onclick="showHome()">Home</a></li>
+<li class="nav-item"><a class="nav-link text-white" href="#" onclick="showProfil()">Profil</a></li>
+<li class="nav-item"><a class="nav-link text-white" href="#work-porto" onclick="showHome()">Works</a></li>
+<li class="nav-item"><a class="nav-link text-white" href="#experience" onclick="showHome()">Experience</a></li>
+<li class="nav-item"><a class="nav-link text-white" href="#skills" onclick="showHome()">Skills</a></li>
+<li class="nav-item"><a class="nav-link text-white" href="#contact" onclick="showHome()">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<div id="homePage" class="page">
+
+<section class="hero bg-white" style="padding-top:120px;">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-md-6">
+<h1 class="fw-bold">Hi, I'm Moh. Syahrir</h1>
+<p class="lead">Web Development & Business Analyst</p>
+</div>
+<div class="col-md-6 text-center">
+<img src="aril.jpg" width="280">
+</div>
+</div>
+</div>
+</section>
+
+<section id="work-porto" class="bg-green">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-md-6">
+<h2>Website Portofolio</h2>
+<p>Website portofolio adalah website pribadi yang digunakan untuk menampilkan profil, kemampuan, dan hasil karya seseorang secara profesional, sehingga memudahkan pihak lain seperti dosen atau perekrut kerja untuk mengenal dan menilai kompetensi pemiliknya. Selain menjadi pelengkap CV, website portofolio juga berfungsi sebagai sarana personal branding yang menunjukkan bukti nyata keahlian melalui proyek yang ditampilkan dan dapat meningkatkan peluang di dunia akademik maupun dunia kerja.</p>
+<button class="btn btn-success" onclick="showDetail('porto')">Detail</button>
+</div>
+<div class="col-md-6 text-center">
+<img src="ai.jpg" class="img-fluid rounded shadow">
+</div>
+</div>
+</div>
+</section>
+
+<section class="bg-white">
+<div class="container">
+<div class="row align-items-center flex-md-row-reverse">
+<div class="col-md-6">
+<h2>Aplikasi Pemesanan Makanan</h2>
+<p>Aplikasi pemesanan makanan adalah sistem berbasis web atau mobile yang memudahkan pengguna memesan makanan secara online dengan menghubungkan pengguna, restoran, dan kurir pengantar. Aplikasi ini memungkinkan pengguna melihat menu digital, memilih makanan, melakukan pembayaran, dan memantau status pesanan hingga sampai, sehingga proses pemesanan menjadi cepat dan efisien. Bagi pengembang, aplikasi ini relevan untuk portofolio karena menunjukkan kemampuan dalam analisis sistem, desain database, pengembangan front-end dan back-end, serta integrasi pembayaran online.</p>
+<button class="btn btn-success" onclick="showDetail('food')">Detail</button>
+</div>
+<div class="col-md-6 text-center">
+<img src="syahrir.jpg" class="img-fluid rounded shadow">
+</div>
+</div>
+</div>
+</section>
+
+<section class="bg-green">
+<div class="container">
+<div class="row align-items-center">
+<div class="col-md-6">
+<h2>Sistem Informasi Akademik</h2>
+<p>Sistem Informasi Akademik adalah aplikasi berbasis web yang mempermudah pengelolaan data akademik di institusi pendidikan, mulai dari pendaftaran mahasiswa, jadwal kuliah, penilaian, hingga laporan akademik. Sistem ini memungkinkan mahasiswa, dosen, dan staf administrasi mengakses dan mengelola informasi secara efisien, seperti melihat nilai, input kehadiran, dan menghasilkan laporan otomatis. Bagi pengembang, proyek ini relevan untuk portofolio karena menunjukkan kemampuan dalam analisis sistem, desain database, pengembangan aplikasi, dan manajemen alur informasi.</p>
+<button class="btn btn-success" onclick="showDetail('siakad')">Detail</button>
+</div>
+<div class="col-md-6 text-center">
+<img src="SIA.jpg" class="img-fluid rounded shadow">
+</div>
+</div>
+</div>
+</section>
+
+<section id="experience" class="bg-white">
+<div class="container text-center">
+<h2 class="fw-bold mb-4">Experience</h2>
+<ul class="list-group col-md-6 mx-auto">
+<li class="list-group-item">Web Developer – Project Kampus</li>
+<li class="list-group-item">Aplikasi Pemesanan Makanan</li>
+<li class="list-group-item">Sistem Informasi Akademik</li>
+</ul>
+</div>
+</section>
+
+<section id="skills" class="bg-green">
+<div class="container text-center">
+<h2 class="fw-bold mb-4">Skills</h2>
+<div class="d-flex flex-wrap justify-content-center gap-3">
+<span class="badge bg-success p-3">Web Development</span>
+<span class="badge bg-success p-3">UI/UX Designer</span>
+<span class="badge bg-success p-3">Business Analyst</span>
+<span class="badge bg-success p-3">Deployment</span>
+<span class="badge bg-success p-3">Database & Data Skill</span>
+<span class="badge bg-success p-3">Software Engineering</span>
+</div>
+</div>
+</section>
+
+<section id="contact" class="bg-white">
+<div class="container text-center">
+<h2>any questions? find me here</h2>
+<p>Email: <a href="mailto:mohsyahrir252@gmail.com">mohsyahrir252@gmail.com</a></p>
+<p>Instagram: <a href="https://instagram.com/mhmmd.0420" target="_blank">@mhmmd.0420</a></p>
+</div>
+</section>
+</div>
+
+<div id="profilPage" class="page">
+<section class="bg-white" style="padding-top:140px;">
+<div class="container">
+<h2 class="text-center mb-4">Form Profil</h2>
+<form class="col-md-6 mx-auto bg-green p-4 rounded shadow">
+<input class="form-control mb-3" placeholder="Nama">
+<input class="form-control mb-3" placeholder="NIM">
+<input class="form-control mb-3" placeholder="Alamat">
+<input class="form-control mb-3" placeholder="Email">
+<input class="form-control mb-3" placeholder="Keahlian">
+<button class="btn btn-success w-100">Simpan</button>
+</form>
+</div>
+</section>
+</div>
+
+<div id="detail-porto" class="page">
+<section class="bg-white" style="padding-top:140px;">
+<div class="container">
+<h2>Detail Website Portofolio</h2>
+<img src="ai.jpg" class="img-fluid rounded mb-4">
+<p>Website portofolio adalah sebuah website pribadi yang digunakan untuk menampilkan informasi diri secara profesional, seperti identitas, latar belakang, serta kemampuan dan keahlian yang dimiliki. Website ini berfungsi sebagai media perkenalan yang dapat diakses secara online oleh berbagai pihak, seperti dosen, perekrut kerja, perusahaan, maupun klien, sehingga memudahkan mereka untuk mengenal profil pemilik website secara menyeluruh.
+Selain menampilkan data diri dan keahlian, website portofolio juga digunakan untuk memamerkan hasil karya atau proyek yang pernah dikerjakan. Proyek-proyek tersebut menjadi bukti nyata atas kemampuan yang dimiliki, baik dalam bidang pengembangan website, analisis sistem, maupun bidang lain yang relevan. Dengan adanya contoh karya, penilaian terhadap kompetensi pemilik website menjadi lebih objektif dan meyakinkan.
+Dengan demikian, website portofolio tidak hanya berperan sebagai pelengkap CV, tetapi juga sebagai sarana personal branding yang penting. Website ini membantu meningkatkan citra profesional, menunjukkan keseriusan dalam bidang yang ditekuni, serta membuka peluang yang lebih besar dalam dunia akademik maupun dunia kerja.</p>
+<button class="btn btn-secondary" onclick="showHome()">← Kembali</button>
+</div>
+</section>
+</div>
+
+<div id="detail-food" class="page">
+<section class="bg-green" style="padding-top:140px;">
+<div class="container">
+<h2>Detail Aplikasi Pemesanan Makanan</h2>
+<img src="syahrir.jpg" class="img-fluid rounded mb-4">
+<p>Aplikasi pemesanan makanan adalah sebuah sistem berbasis web atau mobile yang dirancang untuk memudahkan pengguna dalam memesan makanan secara online tanpa harus datang langsung ke restoran. Aplikasi ini menghubungkan pengguna, restoran, dan kurir pengantar sehingga proses pemesanan menjadi lebih cepat, efisien, dan terorganisir dengan baik.
+Dalam penggunaannya, aplikasi pemesanan makanan memungkinkan pengguna untuk melihat menu digital lengkap dengan harga dan deskripsi, memilih makanan yang diinginkan, serta melakukan pembayaran secara online. Selain itu, aplikasi ini juga menyediakan fitur untuk memantau status pesanan hingga makanan sampai di tangan pengguna, sehingga pengalaman pemesanan menjadi lebih transparan dan nyaman.
+Bagi pengembang, aplikasi pemesanan makanan merupakan proyek yang relevan untuk portofolio karena menampilkan kemampuan dalam analisis sistem, desain database, pengembangan front-end dan back-end, serta integrasi pembayaran online. Proyek ini menjadi bukti nyata dari keterampilan teknis sekaligus kemampuan memahami kebutuhan pengguna dan alur bisnis secara menyeluruh.</p>
+<button class="btn btn-secondary" onclick="showHome()">← Kembali</button>
+</div>
+</section>
+</div>
+
+<div id="detail-siakad" class="page">
+<section class="bg-white" style="padding-top:140px;">
+<div class="container">
+<h2>Detail Sistem Informasi Akademik</h2>
+<img src="SIA.jpg" class="img-fluid rounded mb-4">
+<p>Sistem Informasi Akademik adalah sebuah aplikasi atau sistem berbasis web yang dirancang untuk mempermudah pengelolaan data akademik di institusi pendidikan. Sistem ini mengintegrasikan berbagai proses, mulai dari pendaftaran mahasiswa, pengelolaan jadwal kuliah, penilaian, hingga laporan akademik, sehingga semua informasi dapat diakses dengan cepat dan akurat.
+Sistem Informasi Akademik memungkinkan dosen, mahasiswa, dan staf administrasi untuk berinteraksi dengan data secara efisien. Mahasiswa dapat melihat jadwal kuliah, nilai, dan status akademik, sementara dosen dapat menginput nilai dan mengelola kehadiran. Staf administrasi dapat memantau pendaftaran, mengelola data mahasiswa, dan menghasilkan laporan akademik secara otomatis.
+Bagi pengembang, membuat Sistem Informasi Akademik menjadi proyek yang relevan untuk portofolio karena menunjukkan kemampuan dalam analisis sistem, desain database, pengembangan aplikasi, serta penerapan konsep manajemen data dan alur informasi yang kompleks di lingkungan pendidikan.</p>
+<button class="btn btn-secondary" onclick="showHome()">← Kembali</button>
+</div>
+</section>
+</div>
+
+<footer class="text-center py-4 bg-dark text-white">
+© 2025 Moh Syahrir. All rights reserved.
+</footer>
+
+<script>
+function hideAll(){
+document.querySelectorAll('.page').forEach(p => p.style.display='none');
+}
+function showHome(){
+hideAll();
+document.getElementById('homePage').style.display='block';
+window.scrollTo(0,0);
+}
+function showProfil(){
+hideAll();
+document.getElementById('profilPage').style.display='block';
+window.scrollTo(0,0);
+}
+function showDetail(type){
+hideAll();
+document.getElementById('detail-'+type).style.display='block';
+window.scrollTo(0,0);
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
